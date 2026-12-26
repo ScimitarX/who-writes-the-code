@@ -1,0 +1,1696 @@
+{
+ "music": {
+  "composition": "Original score, composed and rendered in code for this project (tools/score)",
+  "samples": [
+   {
+    "title": "VSCO 2 Community Edition",
+    "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+    "source": "https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0 1.0"
+   }
+  ],
+  "synthesised": [
+   "sub-bass",
+   "warm pads",
+   "tanpura-like drone",
+   "soft low drum bends (kites)",
+   "finale sub drop"
+  ]
+ },
+ "sfx": {
+  "amb_hall": {
+   "files": [
+    "sfx/amb_hall.m4a"
+   ],
+   "sources": [
+    {
+     "id": 118985,
+     "title": "male-foot-walk-marble-stereo.aif",
+     "author": "ragamuffin",
+     "source": "https://freesound.org/s/118985/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 180328,
+     "title": "Soft Wind Blowing.mp3",
+     "author": "Aeonemi",
+     "source": "https://freesound.org/s/180328/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 31571,
+     "title": "Wood Mill (Ventilation).wav",
+     "author": "Walter_Odington",
+     "source": "https://freesound.org/s/31571/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 367221,
+     "title": "Heavy_wooden_door_close_mansion.wav",
+     "author": "elliottmoo",
+     "source": "https://freesound.org/s/367221/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "amb_meadow": {
+   "files": [
+    "sfx/amb_meadow.m4a"
+   ],
+   "sources": [
+    {
+     "id": 388072,
+     "title": "Birds in Spring 02.wav",
+     "author": "jumpbug99",
+     "source": "https://freesound.org/s/388072/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 391277,
+     "title": "Spring Birds Forest 04 Amp.wav",
+     "author": "ANARKYA",
+     "source": "https://freesound.org/s/391277/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 414710,
+     "title": "Morning birds",
+     "author": "fauzansensei",
+     "source": "https://freesound.org/s/414710/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 79253,
+     "title": "Wind in Stanford Trees.wav",
+     "author": "RoofDog",
+     "source": "https://freesound.org/s/79253/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "amb_rain": {
+   "files": [
+    "sfx/amb_rain.m4a"
+   ],
+   "sources": [
+    {
+     "id": 117625,
+     "title": "Tent - int - rain on canvas.wav",
+     "author": "soundmary",
+     "source": "https://freesound.org/s/117625/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 398741,
+     "title": "rain - outside window.wav",
+     "author": "Anthousai",
+     "source": "https://freesound.org/s/398741/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "amb_space": {
+   "files": [
+    "sfx/amb_space.m4a"
+   ],
+   "sources": [
+    {
+     "title": "Synthesised for this project",
+     "license": "original"
+    }
+   ]
+  },
+  "amb_starlings": {
+   "files": [
+    "sfx/amb_starlings.m4a"
+   ],
+   "sources": [
+    {
+     "id": 200332,
+     "title": "Bird flock in a tree",
+     "author": "jsbarrett",
+     "source": "https://freesound.org/s/200332/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 240476,
+     "title": "wings.wav",
+     "author": "Godowan",
+     "source": "https://freesound.org/s/240476/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 31615,
+     "title": "starlings 3.wav",
+     "author": "cognito perceptu",
+     "source": "https://freesound.org/s/31615/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 330965,
+     "title": "Bird Flap B 02.wav",
+     "author": "Adam_N",
+     "source": "https://freesound.org/s/330965/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "amb_wind_soft": {
+   "files": [
+    "sfx/amb_wind_soft.m4a"
+   ],
+   "sources": [
+    {
+     "id": 180328,
+     "title": "Soft Wind Blowing.mp3",
+     "author": "Aeonemi",
+     "source": "https://freesound.org/s/180328/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 238040,
+     "title": "!rm_tree_wind.wav",
+     "author": "raremess",
+     "source": "https://freesound.org/s/238040/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 79253,
+     "title": "Wind in Stanford Trees.wav",
+     "author": "RoofDog",
+     "source": "https://freesound.org/s/79253/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "amb_wind_storm": {
+   "files": [
+    "sfx/amb_wind_storm.m4a"
+   ],
+   "sources": [
+    {
+     "id": 113176,
+     "title": "wind_howling_04.wav",
+     "author": "Fasolt",
+     "source": "https://freesound.org/s/113176/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 344887,
+     "title": "Sound Of Strong Wind.mp3",
+     "author": "thearxx08",
+     "source": "https://freesound.org/s/344887/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "amb_workshop": {
+   "files": [
+    "sfx/amb_workshop.m4a"
+   ],
+   "sources": [
+    {
+     "id": 31571,
+     "title": "Wood Mill (Ventilation).wav",
+     "author": "Walter_Odington",
+     "source": "https://freesound.org/s/31571/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 327817,
+     "title": "wood on wood taps.flac",
+     "author": "arseniiv",
+     "source": "https://freesound.org/s/327817/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "buckle": {
+   "files": [
+    "sfx/buckle_1.m4a",
+    "sfx/buckle_2.m4a",
+    "sfx/buckle_3.m4a",
+    "sfx/buckle_4.m4a"
+   ],
+   "sources": [
+    {
+     "id": 405043,
+     "title": "metal clips and climbing gear handling ext rattling strap dummy victim to gurney for air lift rescue.flac",
+     "author": "kyles",
+     "source": "https://freesound.org/s/405043/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 59318,
+     "title": "metal_rustle_clank.wav",
+     "author": "vibe_crc",
+     "source": "https://freesound.org/s/59318/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "cloth_slide": {
+   "files": [
+    "sfx/cloth_slide_1.m4a",
+    "sfx/cloth_slide_2.m4a",
+    "sfx/cloth_slide_3.m4a",
+    "sfx/cloth_slide_4.m4a"
+   ],
+   "sources": [
+    {
+     "id": 244979,
+     "title": "Wing Flap (Flag Flapping) 1a",
+     "author": "ani_music",
+     "source": "https://freesound.org/s/244979/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 330965,
+     "title": "Bird Flap B 02.wav",
+     "author": "Adam_N",
+     "source": "https://freesound.org/s/330965/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 330966,
+     "title": "Bird Flap B 01.wav",
+     "author": "Adam_N",
+     "source": "https://freesound.org/s/330966/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 330967,
+     "title": "Bird Flap B 05.wav",
+     "author": "Adam_N",
+     "source": "https://freesound.org/s/330967/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 381656,
+     "title": "oblékání a svlékání bundy - dressing and undressing jackets.wav",
+     "author": "13FPanska_Prochazkova_Lucie",
+     "source": "https://freesound.org/s/381656/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 60381,
+     "title": "clothes into rucksack and zip up 002.WAV",
+     "author": "uwesoundboiz",
+     "source": "https://freesound.org/s/60381/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 97167,
+     "title": "Skinnjacka.wav",
+     "author": "Ryding",
+     "source": "https://freesound.org/s/97167/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "horse_snort": {
+   "files": [
+    "sfx/horse_snort.m4a"
+   ],
+   "sources": [
+    {
+     "id": 397236,
+     "title": "Horse Snort.wav",
+     "author": "black_trillium",
+     "source": "https://freesound.org/s/397236/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "kill_switch": {
+   "files": [
+    "sfx/kill_switch.m4a"
+   ],
+   "sources": [
+    {
+     "id": 367221,
+     "title": "Heavy_wooden_door_close_mansion.wav",
+     "author": "elliottmoo",
+     "source": "https://freesound.org/s/367221/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 378680,
+     "title": "hammer down breakers in scaffolding",
+     "author": "13FPanská_Tolar_David",
+     "source": "https://freesound.org/s/378680/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "kite_flutter": {
+   "files": [
+    "sfx/kite_flutter.m4a"
+   ],
+   "sources": [
+    {
+     "id": 280205,
+     "title": "flapping cloth.wav",
+     "author": "memuse",
+     "source": "https://freesound.org/s/280205/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 371717,
+     "title": "F4_clothes in the wind.mp3",
+     "author": "Iamgiorgio",
+     "source": "https://freesound.org/s/371717/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "lamp_on": {
+   "files": [
+    "sfx/lamp_on_1.m4a",
+    "sfx/lamp_on_2.m4a",
+    "sfx/lamp_on_3.m4a"
+   ],
+   "sources": [
+    {
+     "id": 249931,
+     "title": "pressing a light toggle switch",
+     "author": "hintringer",
+     "source": "https://freesound.org/s/249931/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 366897,
+     "title": "Flashlight clicking.wav",
+     "author": "Marissrar",
+     "source": "https://freesound.org/s/366897/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "title": "Synthesised for this project",
+     "license": "original"
+    }
+   ]
+  },
+  "leather": {
+   "files": [
+    "sfx/leather_1.m4a",
+    "sfx/leather_2.m4a",
+    "sfx/leather_3.m4a"
+   ],
+   "sources": [
+    {
+     "id": 127555,
+     "title": "Leather.wav",
+     "author": "romulofs",
+     "source": "https://freesound.org/s/127555/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "loom_clack": {
+   "files": [
+    "sfx/loom_clack_1.m4a",
+    "sfx/loom_clack_2.m4a",
+    "sfx/loom_clack_3.m4a",
+    "sfx/loom_clack_4.m4a"
+   ],
+   "sources": [
+    {
+     "id": 103998,
+     "title": "Wood_Knocks.aif",
+     "author": "RutgerMuller",
+     "source": "https://freesound.org/s/103998/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 103999,
+     "title": "Wood_Knocks_2.aif",
+     "author": "RutgerMuller",
+     "source": "https://freesound.org/s/103999/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 327817,
+     "title": "wood on wood taps.flac",
+     "author": "arseniiv",
+     "source": "https://freesound.org/s/327817/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 391446,
+     "title": "Slotted Spoon whoosh.wav",
+     "author": "saturdaysoundguy",
+     "source": "https://freesound.org/s/391446/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 79387,
+     "title": "drawer_close.wav",
+     "author": "j1987",
+     "source": "https://freesound.org/s/79387/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "needle_ping": {
+   "files": [
+    "sfx/needle_ping_1.m4a",
+    "sfx/needle_ping_2.m4a"
+   ],
+   "sources": [
+    {
+     "id": 398496,
+     "title": "wind chimes - single 04.wav",
+     "author": "Anthousai",
+     "source": "https://freesound.org/s/398496/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_B5_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_D6_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    }
+   ]
+  },
+  "net": {
+   "files": [
+    "sfx/net_1.m4a",
+    "sfx/net_2.m4a",
+    "sfx/net_3.m4a",
+    "sfx/net_4.m4a"
+   ],
+   "sources": [
+    {
+     "id": 391446,
+     "title": "Slotted Spoon whoosh.wav",
+     "author": "saturdaysoundguy",
+     "source": "https://freesound.org/s/391446/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "page": {
+   "files": [
+    "sfx/page_1.m4a",
+    "sfx/page_2.m4a",
+    "sfx/page_3.m4a",
+    "sfx/page_4.m4a"
+   ],
+   "sources": [
+    {
+     "id": 332112,
+     "title": "newspaper_open_point.wav",
+     "author": "rambler52",
+     "source": "https://freesound.org/s/332112/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 382654,
+     "title": "Paper Fluttering.wav",
+     "author": "bbrocer",
+     "source": "https://freesound.org/s/382654/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 391446,
+     "title": "Slotted Spoon whoosh.wav",
+     "author": "saturdaysoundguy",
+     "source": "https://freesound.org/s/391446/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "page_flock": {
+   "files": [
+    "sfx/page_flock.m4a"
+   ],
+   "sources": [
+    {
+     "id": 153412,
+     "title": "paper movement.wav",
+     "author": "Kyodon",
+     "source": "https://freesound.org/s/153412/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 332112,
+     "title": "newspaper_open_point.wav",
+     "author": "rambler52",
+     "source": "https://freesound.org/s/332112/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 371717,
+     "title": "F4_clothes in the wind.mp3",
+     "author": "Iamgiorgio",
+     "source": "https://freesound.org/s/371717/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 382654,
+     "title": "Paper Fluttering.wav",
+     "author": "bbrocer",
+     "source": "https://freesound.org/s/382654/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 426816,
+     "title": "paper_rustle_1.wav",
+     "author": "StarTowerStudio",
+     "source": "https://freesound.org/s/426816/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "paper_fly": {
+   "files": [
+    "sfx/paper_fly_1.m4a",
+    "sfx/paper_fly_2.m4a",
+    "sfx/paper_fly_3.m4a"
+   ],
+   "sources": [
+    {
+     "id": 332112,
+     "title": "newspaper_open_point.wav",
+     "author": "rambler52",
+     "source": "https://freesound.org/s/332112/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 382654,
+     "title": "Paper Fluttering.wav",
+     "author": "bbrocer",
+     "source": "https://freesound.org/s/382654/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 391446,
+     "title": "Slotted Spoon whoosh.wav",
+     "author": "saturdaysoundguy",
+     "source": "https://freesound.org/s/391446/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "pigment": {
+   "files": [
+    "sfx/pigment_1.m4a",
+    "sfx/pigment_2.m4a",
+    "sfx/pigment_3.m4a"
+   ],
+   "sources": [
+    {
+     "id": 235561,
+     "title": "salt shaking.wav",
+     "author": "simosco",
+     "source": "https://freesound.org/s/235561/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 344553,
+     "title": "Salt Shaker;Shaken.wav",
+     "author": "dster777",
+     "source": "https://freesound.org/s/344553/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 410335,
+     "title": "Water drop / Splash",
+     "author": "bxyorna",
+     "source": "https://freesound.org/s/410335/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 420220,
+     "title": "37 - 11 Water drops - Short.WAV",
+     "author": "14FPanska_Nemec_Petr",
+     "source": "https://freesound.org/s/420220/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 42978,
+     "title": "3 waterdrops.wav",
+     "author": "jaava73",
+     "source": "https://freesound.org/s/42978/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "pluck": {
+   "files": [
+    "sfx/pluck_1.m4a",
+    "sfx/pluck_2.m4a",
+    "sfx/pluck_3.m4a",
+    "sfx/pluck_4.m4a",
+    "sfx/pluck_5.m4a",
+    "sfx/pluck_6.m4a",
+    "sfx/pluck_7.m4a",
+    "sfx/pluck_8.m4a",
+    "sfx/pluck_9.m4a",
+    "sfx/pluck_10.m4a"
+   ],
+   "sources": [
+    {
+     "title": "Strings/Harp/KSHarp_A2_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_A4_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_B3_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_C3_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_C5_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_D2_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_D4_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_E3_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_F2_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_F4_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_G3_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    }
+   ]
+  },
+  "press_lever": {
+   "files": [
+    "sfx/press_lever_1.m4a",
+    "sfx/press_lever_2.m4a"
+   ],
+   "sources": [
+    {
+     "id": 159645,
+     "title": "CHAIR,_WOODEN_SQUEAKS2.wav",
+     "author": "rightpurdy",
+     "source": "https://freesound.org/s/159645/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 367221,
+     "title": "Heavy_wooden_door_close_mansion.wav",
+     "author": "elliottmoo",
+     "source": "https://freesound.org/s/367221/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 378680,
+     "title": "hammer down breakers in scaffolding",
+     "author": "13FPanská_Tolar_David",
+     "source": "https://freesound.org/s/378680/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 395042,
+     "title": "Turn crank_Old_Metal_Machine_Loop.wav",
+     "author": "AslakHostaker",
+     "source": "https://freesound.org/s/395042/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 396429,
+     "title": "ClothingEquip.mp3",
+     "author": "SoundEffEcks",
+     "source": "https://freesound.org/s/396429/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 402464,
+     "title": "Door Open Close Heavy Wooden Medium Creak Seal Theatre",
+     "author": "LampEight",
+     "source": "https://freesound.org/s/402464/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "press_print": {
+   "files": [
+    "sfx/press_print.m4a"
+   ],
+   "sources": [
+    {
+     "id": 159645,
+     "title": "CHAIR,_WOODEN_SQUEAKS2.wav",
+     "author": "rightpurdy",
+     "source": "https://freesound.org/s/159645/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 367221,
+     "title": "Heavy_wooden_door_close_mansion.wav",
+     "author": "elliottmoo",
+     "source": "https://freesound.org/s/367221/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 378680,
+     "title": "hammer down breakers in scaffolding",
+     "author": "13FPanská_Tolar_David",
+     "source": "https://freesound.org/s/378680/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 395042,
+     "title": "Turn crank_Old_Metal_Machine_Loop.wav",
+     "author": "AslakHostaker",
+     "source": "https://freesound.org/s/395042/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 396429,
+     "title": "ClothingEquip.mp3",
+     "author": "SoundEffEcks",
+     "source": "https://freesound.org/s/396429/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 402464,
+     "title": "Door Open Close Heavy Wooden Medium Creak Seal Theatre",
+     "author": "LampEight",
+     "source": "https://freesound.org/s/402464/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "pull_chain": {
+   "files": [
+    "sfx/pull_chain_1.m4a",
+    "sfx/pull_chain_2.m4a"
+   ],
+   "sources": [
+    {
+     "id": 327817,
+     "title": "wood on wood taps.flac",
+     "author": "arseniiv",
+     "source": "https://freesound.org/s/327817/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 366897,
+     "title": "Flashlight clicking.wav",
+     "author": "Marissrar",
+     "source": "https://freesound.org/s/366897/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 68139,
+     "title": "keys jingle.wav",
+     "author": "jrssandoval",
+     "source": "https://freesound.org/s/68139/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "punch": {
+   "files": [
+    "sfx/punch_1.m4a",
+    "sfx/punch_2.m4a",
+    "sfx/punch_3.m4a",
+    "sfx/punch_4.m4a"
+   ],
+   "sources": [
+    {
+     "id": 104000,
+     "title": "Wood_Knocks_3.aif",
+     "author": "RutgerMuller",
+     "source": "https://freesound.org/s/104000/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 337231,
+     "title": "pentax me - shutter 02.wav",
+     "author": "Anthousai",
+     "source": "https://freesound.org/s/337231/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 433597,
+     "title": "Typewriter Button SLIDE 2B.wav",
+     "author": "mincedbeats",
+     "source": "https://freesound.org/s/433597/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 433599,
+     "title": "Typewriter Button SLIDE 1B.wav",
+     "author": "mincedbeats",
+     "source": "https://freesound.org/s/433599/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 433600,
+     "title": "Typewriter Button SLIDE 1A.wav",
+     "author": "mincedbeats",
+     "source": "https://freesound.org/s/433600/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "relay": {
+   "files": [
+    "sfx/relay_1.m4a",
+    "sfx/relay_2.m4a",
+    "sfx/relay_3.m4a"
+   ],
+   "sources": [
+    {
+     "id": 249931,
+     "title": "pressing a light toggle switch",
+     "author": "hintringer",
+     "source": "https://freesound.org/s/249931/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 367221,
+     "title": "Heavy_wooden_door_close_mansion.wav",
+     "author": "elliottmoo",
+     "source": "https://freesound.org/s/367221/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 378680,
+     "title": "hammer down breakers in scaffolding",
+     "author": "13FPanská_Tolar_David",
+     "source": "https://freesound.org/s/378680/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "shuttle": {
+   "files": [
+    "sfx/shuttle_1.m4a",
+    "sfx/shuttle_2.m4a"
+   ],
+   "sources": [
+    {
+     "id": 103998,
+     "title": "Wood_Knocks.aif",
+     "author": "RutgerMuller",
+     "source": "https://freesound.org/s/103998/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 103999,
+     "title": "Wood_Knocks_2.aif",
+     "author": "RutgerMuller",
+     "source": "https://freesound.org/s/103999/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 327817,
+     "title": "wood on wood taps.flac",
+     "author": "arseniiv",
+     "source": "https://freesound.org/s/327817/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 391446,
+     "title": "Slotted Spoon whoosh.wav",
+     "author": "saturdaysoundguy",
+     "source": "https://freesound.org/s/391446/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 79387,
+     "title": "drawer_close.wav",
+     "author": "j1987",
+     "source": "https://freesound.org/s/79387/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "silk": {
+   "files": [
+    "sfx/silk_1.m4a",
+    "sfx/silk_2.m4a",
+    "sfx/silk_3.m4a",
+    "sfx/silk_4.m4a"
+   ],
+   "sources": [
+    {
+     "id": 367328,
+     "title": "160170_wind blowing curtain_OWI.WAV",
+     "author": "CarloVan19",
+     "source": "https://freesound.org/s/367328/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 381656,
+     "title": "oblékání a svlékání bundy - dressing and undressing jackets.wav",
+     "author": "13FPanska_Prochazkova_Lucie",
+     "source": "https://freesound.org/s/381656/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 60381,
+     "title": "clothes into rucksack and zip up 002.WAV",
+     "author": "uwesoundboiz",
+     "source": "https://freesound.org/s/60381/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "steel_tube": {
+   "files": [
+    "sfx/steel_tube_1.m4a",
+    "sfx/steel_tube_2.m4a",
+    "sfx/steel_tube_3.m4a",
+    "sfx/steel_tube_4.m4a"
+   ],
+   "sources": [
+    {
+     "id": 367221,
+     "title": "Heavy_wooden_door_close_mansion.wav",
+     "author": "elliottmoo",
+     "source": "https://freesound.org/s/367221/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 369094,
+     "title": "VSH-24-knuckle-thump-metal pipe-long.wav",
+     "author": "newagesoup",
+     "source": "https://freesound.org/s/369094/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 369132,
+     "title": "VSH-32-hand-slap-metal pipe-short.wav",
+     "author": "newagesoup",
+     "source": "https://freesound.org/s/369132/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 369135,
+     "title": "VSH-33-knuckle-thump-metal pipe-short-rattle.wav",
+     "author": "newagesoup",
+     "source": "https://freesound.org/s/369135/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "string_tension": {
+   "files": [
+    "sfx/string_tension.m4a"
+   ],
+   "sources": [
+    {
+     "id": 159645,
+     "title": "CHAIR,_WOODEN_SQUEAKS2.wav",
+     "author": "rightpurdy",
+     "source": "https://freesound.org/s/159645/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 264155,
+     "title": "creak7.wav",
+     "author": "Reitanna",
+     "source": "https://freesound.org/s/264155/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 398746,
+     "title": "creak - front door 03.wav",
+     "author": "Anthousai",
+     "source": "https://freesound.org/s/398746/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "title": "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v1_rr1.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    }
+   ]
+  },
+  "sweep": {
+   "files": [
+    "sfx/sweep_1.m4a",
+    "sfx/sweep_2.m4a",
+    "sfx/sweep_3.m4a"
+   ],
+   "sources": [
+    {
+     "id": 97167,
+     "title": "Skinnjacka.wav",
+     "author": "Ryding",
+     "source": "https://freesound.org/s/97167/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_A2_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_A4_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_A6_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_B3_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_B5_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_C3_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_C5_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_D2_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_D4_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_D6_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_E3_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_E5_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_F2_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_F4_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_F6_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_G3_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    },
+    {
+     "title": "Strings/Harp/KSHarp_G5_mf.wav",
+     "author": "Versilian Studios LLC (Sam Gossner); upright piano, organ and other sets by the contributors named in the library",
+     "source": "https://github.com/sgossner/VSCO-2-CE",
+     "license": "CC0 1.0",
+     "library": "VSCO 2 Community Edition"
+    }
+   ]
+  },
+  "thunder": {
+   "files": [
+    "sfx/thunder_1.m4a",
+    "sfx/thunder_2.m4a"
+   ],
+   "sources": [
+    {
+     "id": 87963,
+     "title": "thunder.wav",
+     "author": "guitarguy1985",
+     "source": "https://freesound.org/s/87963/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 96078,
+     "title": "ThunderRoll02.wav",
+     "author": "higginsdj",
+     "source": "https://freesound.org/s/96078/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "typing": {
+   "files": [
+    "sfx/typing.m4a"
+   ],
+   "sources": [
+    {
+     "id": 330900,
+     "title": "Mechanical Keyboard Typing.mp3",
+     "author": "ChickenMan669",
+     "source": "https://freesound.org/s/330900/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 365073,
+     "title": "keyboardtypingfast.wav",
+     "author": "sniperous",
+     "source": "https://freesound.org/s/365073/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "ui_close": {
+   "files": [
+    "sfx/ui_close.m4a"
+   ],
+   "sources": [
+    {
+     "id": 327817,
+     "title": "wood on wood taps.flac",
+     "author": "arseniiv",
+     "source": "https://freesound.org/s/327817/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 381656,
+     "title": "oblékání a svlékání bundy - dressing and undressing jackets.wav",
+     "author": "13FPanska_Prochazkova_Lucie",
+     "source": "https://freesound.org/s/381656/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "ui_open": {
+   "files": [
+    "sfx/ui_open.m4a"
+   ],
+   "sources": [
+    {
+     "id": 327817,
+     "title": "wood on wood taps.flac",
+     "author": "arseniiv",
+     "source": "https://freesound.org/s/327817/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 381656,
+     "title": "oblékání a svlékání bundy - dressing and undressing jackets.wav",
+     "author": "13FPanska_Prochazkova_Lucie",
+     "source": "https://freesound.org/s/381656/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "ui_tick": {
+   "files": [
+    "sfx/ui_tick_1.m4a",
+    "sfx/ui_tick_2.m4a"
+   ],
+   "sources": [
+    {
+     "id": 327817,
+     "title": "wood on wood taps.flac",
+     "author": "arseniiv",
+     "source": "https://freesound.org/s/327817/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 381656,
+     "title": "oblékání a svlékání bundy - dressing and undressing jackets.wav",
+     "author": "13FPanska_Prochazkova_Lucie",
+     "source": "https://freesound.org/s/381656/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "weave": {
+   "files": [
+    "sfx/weave_1.m4a",
+    "sfx/weave_2.m4a"
+   ],
+   "sources": [
+    {
+     "id": 103998,
+     "title": "Wood_Knocks.aif",
+     "author": "RutgerMuller",
+     "source": "https://freesound.org/s/103998/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 327817,
+     "title": "wood on wood taps.flac",
+     "author": "arseniiv",
+     "source": "https://freesound.org/s/327817/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 381656,
+     "title": "oblékání a svlékání bundy - dressing and undressing jackets.wav",
+     "author": "13FPanska_Prochazkova_Lucie",
+     "source": "https://freesound.org/s/381656/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 391446,
+     "title": "Slotted Spoon whoosh.wav",
+     "author": "saturdaysoundguy",
+     "source": "https://freesound.org/s/391446/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 60380,
+     "title": "clothes into rucksack and zip up 001.WAV",
+     "author": "uwesoundboiz",
+     "source": "https://freesound.org/s/60380/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "whoosh_low": {
+   "files": [
+    "sfx/whoosh_low_1.m4a",
+    "sfx/whoosh_low_2.m4a",
+    "sfx/whoosh_low_3.m4a"
+   ],
+   "sources": [
+    {
+     "id": 180328,
+     "title": "Soft Wind Blowing.mp3",
+     "author": "Aeonemi",
+     "source": "https://freesound.org/s/180328/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 391445,
+     "title": "Ukulele Whoosh 2 .wav",
+     "author": "saturdaysoundguy",
+     "source": "https://freesound.org/s/391445/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 391449,
+     "title": "Ukulele Whoosh 3.wav",
+     "author": "saturdaysoundguy",
+     "source": "https://freesound.org/s/391449/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 427823,
+     "title": "Whoosh #1",
+     "author": "Kinoton",
+     "source": "https://freesound.org/s/427823/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 60011,
+     "title": "whoosh 24",
+     "author": "qubodup",
+     "source": "https://freesound.org/s/60011/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 72189,
+     "title": "whip01.wav",
+     "author": "snowflakes",
+     "source": "https://freesound.org/s/72189/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  "wings": {
+   "files": [
+    "sfx/wings_1.m4a",
+    "sfx/wings_2.m4a"
+   ],
+   "sources": [
+    {
+     "id": 240476,
+     "title": "wings.wav",
+     "author": "Godowan",
+     "source": "https://freesound.org/s/240476/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "id": 414671,
+     "title": "short pigeon wing flap",
+     "author": "zouzmusic",
+     "source": "https://freesound.org/s/414671/",
+     "via": "FSD50K dataset (https://zenodo.org/records/4060432)",
+     "license": "CC0 1.0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "file": "img/punchcard.webp",
+  "title": "Blue-punch-card-front-horiz.png",
+  "author": "Gwern, adapted by agr",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue-punch-card-front-horiz.png"
+ },
+ {
+  "file": "img/keypunch.webp",
+  "title": "Keypunch operator 1950 census IBM 016.jpg",
+  "author": "U.S. Census Bureau employees",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Keypunch_operator_1950_census_IBM_016.jpg"
+ },
+ {
+  "file": "img/bombe.webp",
+  "title": "Wartime picture of a Bletchley Park Bombe.jpg",
+  "author": "Unknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Wartime_picture_of_a_Bletchley_Park_Bombe.jpg"
+ },
+ {
+  "file": "img/printer1568.webp",
+  "title": "Printer in 1568-ce.png",
+  "author": "Jost Amman",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Printer_in_1568-ce.png"
+ },
+ {
+  "file": "img/scribe.webp",
+  "title": "Jean Miélot, Brussels.jpg",
+  "author": "Unknown miniaturist, Royal Library of Belgium",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Jean_Mi%C3%A9lot,_Brussels.jpg"
+ },
+ {
+  "file": "img/deepfield.webp",
+  "title": "Hubble ultra deep field high rez edit1.jpg",
+  "author": "NASA and ESA, edited by Noodle snacks",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field_high_rez_edit1.jpg"
+ },
+ {
+  "file": "img/murmuration.webp",
+  "title": "Murmuration.jpg",
+  "author": "Sarlote Cirule",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Murmuration.jpg"
+ },
+ {
+  "file": "img/programdeck.webp",
+  "title": "Punched card program deck.agr.jpg",
+  "author": "ArnoldReinhold",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Punched_card_program_deck.agr.jpg"
+ },
+ {
+  "file": "img/calculator.webp",
+  "title": "Metalmate Calculator 02.jpg",
+  "author": "Mister rf",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Metalmate_Calculator_02.jpg"
+ },
+ {
+  "file": "img/datacentre.webp",
+  "title": "BalticServers data center.jpg",
+  "author": "BalticServers.com",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+ },
+ {
+  "file": "img/earth.webp",
+  "title": "Earth maps: day, clouds, night",
+  "author": "Solar System Scope",
+  "license": "CC BY 4.0",
+  "source": "https://www.solarsystemscope.com/textures/"
+ },
+ {
+  "file": "space/moon.webp",
+  "title": "CGI Moon Kit: elevation and colour",
+  "author": "NASA's Scientific Visualization Studio",
+  "license": "Public domain",
+  "source": "https://science.nasa.gov/svs/cgi-moon-kit/"
+ }
+]

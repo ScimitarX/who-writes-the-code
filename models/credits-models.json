@@ -1,0 +1,50 @@
+{
+ "models": [
+  {
+   "file": "ph/horse_statue_01.glb",
+   "title": "Horse Statue 01",
+   "author": "Rico Cilliers",
+   "source": "https://polyhaven.com/a/horse_statue_01",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "ph/marble_bust_01.glb",
+   "title": "Marble Bust 01",
+   "author": "Rico Cilliers",
+   "source": "https://polyhaven.com/a/marble_bust_01",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "ph/fancy_picture_frame_02.glb",
+   "title": "Fancy Picture Frame 02",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "source": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "licence": "CC0 1.0"
+  },
+  {
+   "title": "Surface textures",
+   "author": "Poly Haven",
+   "source": "https://polyhaven.com/textures",
+   "licence": "CC0 1.0"
+  }
+ ],
+ "made_for_this_site": {
+  "models": [
+   "own/silk_a.glb",
+   "own/silk_b.glb",
+   "own/silk_c.glb",
+   "own/pendant.glb",
+   "own/harness.glb",
+   "own/scaffold_kit.glb",
+   "own/loom.glb",
+   "own/press.glb",
+   "own/kite.glb",
+   "own/sheet_b.glb"
+  ],
+  "textures": [
+   "tex/brushed_d.webp",
+   "tex/brushed_n.webp"
+  ],
+  "tool": "Blender 5 (Python)"
+ }
+}
